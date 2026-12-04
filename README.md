@@ -2,7 +2,8 @@
 A simple to-do app for busy teams.
 
 ## Problem
-Teams lose track of small tasks across chat and email.
+- Teams lose track of small tasks across chat and email.
+- PM's unable to identify who a task is assigned to.
 
 ## Target users
 - Team leads with 3–10 direct reports
