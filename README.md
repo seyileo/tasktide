@@ -9,3 +9,4 @@ Teams lose track of small tasks across chat and email.
 
 ## Success metric
 - 40% of new users create 5+ tasks in week one
+- 15% of existing users can find a task they have been assigned to in less than 1 minute
